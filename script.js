@@ -28,28 +28,28 @@
    ============================================================ */
 const IMG = {
   /* Page backgrounds and small pictures */
-  cover: "D:/SCHOOL/Geovisualization/Geovisual_Image/xam-nhap-man-3_1638848472.jpeg",
-  nextBg: "/STARFARM_maps_Eng/StoryMap_Photo/sen_flower_pattern.jpg",
-  quoteBg: "/STARFARM_maps_Eng/assets/quote-bg.jpg", // picture behind the farmer quote
-  favicon: "/STARFARM_maps_Eng/StoryMap_Photo/ACROSS_Logo.png", // logo shown on the browser tab
-  qr: "/STARFARM_maps_Eng/StoryMap_Photo/starfarm_maps_qr.png", // QR code in the share box
+  cover: "/School_Geovisual/Geovisual_Image/xam-nhap-man-3_1638848472.jpeg",
+  nextBg: "/School_Geovisual/StoryMap_Photo/sen_flower_pattern.jpg",
+  quoteBg: "/School_Geovisual/assets/quote-bg.jpg", // picture behind the farmer quote
+  /*favicon: "/STARFARM_maps_Eng/StoryMap_Photo/ACROSS_Logo.png", // logo shown on the browser tab
+  qr: "/STARFARM_maps_Eng/StoryMap_Photo/starfarm_maps_qr.png", // QR code in the share box*/
 
   /* Illustrations */
-  farmer: "D:/SCHOOL/Geovisualization/Geovisual_Image/XNM.jpg", // farmer planting rice
-  cropFarmer: "/STARFARM_maps_Eng/StoryMap_Photo/TrongLua5.png", // picture beside the Total Crop Surface text: change the file name
-  farmerHoe: "D:/SCHOOL/Geovisualization/Geovisual_Image/xam-nhap-man-3_1638848472.jpeg", // farmer hoeing
-  tractor: "D:/SCHOOL/Geovisualization/Geovisual_Image/7421.jpg",
-  boatLotus: "D:/SCHOOL/Geovisualization/Geovisual_Image/han-man-2-edit-1792975859076822379711.webp", // lotus harvest
-  boatFishing: "D:/SCHOOL/Geovisualization/Geovisual_Image/hanhanxamnhapmanodbsclgaythiethaihon4600tydong-1712222236928.webp",
+  farmer: "/School_Geovisual/Geovisual_Image/XNM.jpg", // farmer planting rice
+  cropFarmer: "/School_Geovisual/StoryMap_Photo/TrongLua5.png", // picture beside the Total Crop Surface text: change the file name
+  farmerHoe: "/School_Geovisual/Geovisual_Image/xam-nhap-man-3_1638848472.jpeg", // farmer hoeing
+  tractor: "/School_Geovisual/Geovisual_Image/7421.jpg",
+  boatLotus: "/School_Geovisual/Geovisual_Image/han-man-2-edit-1792975859076822379711.webp", // lotus harvest
+  boatFishing: "/School_Geovisual/Geovisual_Image/hanhanxamnhapmanodbsclgaythiethaihon4600tydong-1712222236928.webp",
 
   /* Maps (web pages shown in iframes) */
-  overview: "D:/SCHOOL/Geovisualization/Geovisual_Provinces/index_province.html", // Vietnam Mekong Delta
-  salinity: "D:/SCHOOL/Geovisualization/Geovisual_SWI/index_swi.html", // Saltwater Intrusion
+  overview: "/School_Geovisual/Geovisual_Provinces/index_province.html", // Vietnam Mekong Delta
+  salinity: "/School_Geovisual/Geovisual_SWI/index_swi.html", // Saltwater Intrusion
   /*methaneCf: "/STARFARM_maps_Eng/WebGIS_Methane/WebGIS_Methane_Scen1/index_me1.html", // 100% continuous flooding (left)
   methaneAwd: "/STARFARM_maps_Eng/WebGIS_Methane/WebGIS_Methane_Scen11/index_me11.html", // 100% AWD (right)*/
 
   /* Changes in Cultivation Practices maps */
-  pctchg: "D:/SCHOOL/Geovisualization/Geovisual_Image/Xam-Nhap-Man-Tro-Lai.jpg",
+  pctchg: "/School_Geovisual/Geovisual_Image/Xam-Nhap-Man-Tro-Lai.jpg",
 
   /* Total Crop Surface maps, one per province */
   /*province: {
