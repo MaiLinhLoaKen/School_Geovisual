@@ -92,7 +92,7 @@ const CONFIG = {
     },*/
     {
       name: 'Country boundaries',
-      url: 'D:/SCHOOL/Geovisualization/Geovisual_SWI_Data/VietNam_BienGioiQG_Simplified.json',
+      url: '/School_Geovisual/Geovisual_SWI_Data/VietNam_BienGioiQG_Simplified.json',
       group: 'Chú giải',                            // same group = one legend box
       legend: false,                              // no legend box for this layer
       legendScale: 1,                             // legend symbol size (1 = same as map, 0.8 = smaller)
@@ -106,7 +106,7 @@ const CONFIG = {
     },
     {
       name: 'Province boundaries',
-      url: 'D:/SCHOOL/Geovisualization/Geovisual_SWI_Data/VietNam_TinhThanhLine_Bound_Simplified.json',
+      url: '/School_Geovisual/Geovisual_SWI_Data/VietNam_TinhThanhLine_Bound_Simplified.json',
       group: 'Chú giải',
       legend: false,                                 // no legend box for this layer
       minZoom: 7,                                 // hide when zoomed out further than this
@@ -117,7 +117,7 @@ const CONFIG = {
     },
     {
       name: 'Roads',
-      url: 'D:/SCHOOL/Geovisualization/Geovisual_SWI_Data/DuongBo.geojson',
+      url: '/School_Geovisual/Geovisual_SWI_Data/DuongBo.geojson',
       group: 'Chú giải',
       legend: false,                                 // no legend box for this layer
       minZoom: 10,                                 // hide when zoomed out further than this
@@ -125,7 +125,7 @@ const CONFIG = {
     },
     {
       name: 'SWI Pct',
-      url: 'D:/SCHOOL/Geovisualization/Geovisual_SWI_Data/SWI_Pct_Simplified.json',
+      url: '/School_Geovisual/Geovisual_SWI_Data/SWI_Pct_Simplified.json',
       group: 'Chú giải',
       legend: false,                                 // no legend box for this layer
       style: { fill: '#00000000', fillOp: 0.4, stroke: '#00000016', weight: 1 },
@@ -135,21 +135,21 @@ const CONFIG = {
     },
     {
       name: 'Đường đẳng độ mặn 2016',
-      url: 'D:/SCHOOL/Geovisualization/Geovisual_SWI_Data/ObservedIsoline.geojson',
+      url: '/School_Geovisual/Geovisual_SWI_Data/ObservedIsoline.geojson',
       group: 'Chú giải',
       minZoom: 10,                                 // hide when zoomed out further than this
       style: { stroke: '#ff7f00', weight: 1.75 }
     },
     {
       name: 'Đường đẳng độ mặn 2040 được dự báo',
-      url: 'D:/SCHOOL/Geovisualization/Geovisual_SWI_Data/WorstcaseIsoline.geojson',
+      url: '/School_Geovisual/Geovisual_SWI_Data/WorstcaseIsoline.geojson',
       group: 'Chú giải',
       minZoom: 10,                                 // hide when zoomed out further than this
       style: { stroke: '#e31a1c', weight: 1.75 }
     },
     {
       name: 'Diện tích bị xâm nhập mặn 2016',
-      url: 'D:/SCHOOL/Geovisualization/Geovisual_SWI_Data/Intruded2016.geojson',
+      url: '/School_Geovisual/Geovisual_SWI_Data/Intruded2016.geojson',
       group: 'Chú giải',
       style: {
         fill: '#f5ea1a', fillOp: 0.9, stroke: '#f5eb1a', weight: 1,
@@ -160,7 +160,7 @@ const CONFIG = {
     },
     {
       name: 'Diện tích bị xâm nhập mặn 2040 được dự báo',
-      url: 'D:/SCHOOL/Geovisualization/Geovisual_SWI_Data/IntrudedDifference.geojson',
+      url: '/School_Geovisual/Geovisual_SWI_Data/IntrudedDifference.geojson',
       group: 'Chú giải',                        
       style: { 
         fill: '#e31a1ddc', fillOp: 0.4, stroke: '#e31a1c', weight: 1,
@@ -171,14 +171,14 @@ const CONFIG = {
     },
     {
       name: '',
-      tiles: 'D:/SCHOOL/Geovisualization/Geovisual_SWI_Data/Rice_lost_predict_Tile/{z}/{x}/{y}.png',
+      tiles: '/School_Geovisual/Geovisual_SWI_Data/Rice_lost_predict_Tile/{z}/{x}/{y}.png',
       maxNativeZoom: 14,            // the Maximum zoom you chose in QGIS; closer zoom enlarges the tiles
       legend: [{ color: '#f37b4c', label: 'Diện tích lúa bị ảnh hưởng dự báo năm 2040' }],
       style: { opacity: 0.9 }
     },
     {
       name: '',
-      tiles: 'D:/SCHOOL/Geovisualization/Geovisual_SWI_Data/Rice_2016_Tile/{z}/{x}/{y}.png',
+      tiles: '/School_Geovisual/Geovisual_SWI_Data/Rice_2016_Tile/{z}/{x}/{y}.png',
       maxNativeZoom: 14,            // the Maximum zoom you chose in QGIS; closer zoom enlarges the tiles
       legend: [{ color: '#c0d57b', label: 'Diện tích lúa được canh tác vào năm 2016' }],
       style: { opacity: 0.9 }
